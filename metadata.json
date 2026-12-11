@@ -1,0 +1,6 @@
+{
+  "name": "Basel Al-Sharaawi Keyboard",
+  "description": "Offline bilingual Arabic and English Android Input Method Editor (IME) with Yemeni dialect support, personal learning dictionary, and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
